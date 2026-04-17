@@ -1,0 +1,16 @@
+
+> reserveo@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.4 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 545ms
+
+○ Compiling / ...
+ GET / 200 in 7.3s (next.js: 6.3s, application-code: 986ms)
+ GET /explore 200 in 821ms (next.js: 494ms, application-code: 327ms)
+ GET /venue 200 in 741ms (next.js: 515ms, application-code: 226ms)
+ GET /checkout 200 in 745ms (next.js: 550ms, application-code: 195ms)
+ GET / 200 in 117ms (next.js: 7ms, application-code: 110ms)
+ GET /venue 200 in 130ms (next.js: 6ms, application-code: 124ms)
