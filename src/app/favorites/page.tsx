@@ -1,16 +1,21 @@
+import TopAppBar from '@/components/TopAppBar';
+import BottomNavBar from '@/components/BottomNavBar';
+
 export default function Favorites() {
   return (
     <>
-      {/* TopAppBar */}
-      <header className="bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl fixed top-0 w-full z-50 shadow-[0px_12px_32px_rgba(25,28,29,0.06)] tonal-shift bg-slate-50 dark:bg-slate-800/50">
-        <div className="flex items-center justify-between px-6 h-16 w-full">
-          <div className="flex items-center gap-4">
-            <span className="material-symbols-outlined text-violet-700 dark:text-violet-400 active:scale-95 transition-transform" data-icon="arrow_back">arrow_back</span>
-            <h1 className="font-manrope font-bold text-lg tracking-tight text-violet-700 dark:text-violet-400">Favorit</h1>
+      <TopAppBar
+        title="Favorit"
+        showBackIcon={true}
+        showMenuIcon={false}
+        transparent={true}
+        rightAction={
+          <div className="font-manrope font-black text-[#451ebb] dark:text-[#5d3fd3] tracking-tighter text-xl">
+            Reserveo
           </div>
-          <div className="font-manrope font-black text-violet-700 dark:text-violet-400 tracking-tighter text-xl">Reserveo</div>
-        </div>
-      </header>
+        }
+        className="tonal-shift bg-slate-50 dark:bg-slate-800/50"
+      />
 
       <main className="pt-24 px-6 pb-32">
         {/* Editorial Header */}
@@ -167,25 +172,7 @@ export default function Favorites() {
         </div>
       </main>
 
-      {/* BottomNavBar */}
-      <nav className="bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 z-50 rounded-t-[1.5rem] shadow-[0px_-12px_32px_rgba(25,28,29,0.06)] tonal-shift">
-        <a className="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-4 py-1.5 hover:text-violet-600 active:scale-90 transition-all duration-200" href="#">
-          <span className="material-symbols-outlined mb-1" data-icon="explore">explore</span>
-          <span className="font-inter text-[10px] font-semibold uppercase tracking-wider">Eksplor</span>
-        </a>
-        <a className="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-4 py-1.5 hover:text-violet-600 active:scale-90 transition-all duration-200" href="#">
-          <span className="material-symbols-outlined mb-1" data-icon="confirmation_number">confirmation_number</span>
-          <span className="font-inter text-[10px] font-semibold uppercase tracking-wider">Pesanan</span>
-        </a>
-        <a className="flex flex-col items-center justify-center text-violet-700 dark:text-violet-300 bg-violet-50 dark:bg-violet-900/30 rounded-2xl px-4 py-1.5 active:scale-90 transition-all duration-200" href="#">
-          <span className="material-symbols-outlined mb-1 filled-icon" data-icon="favorite" style={{ fontVariationSettings: "'FILL' 1" }}>favorite</span>
-          <span className="font-inter text-[10px] font-semibold uppercase tracking-wider">Favorit</span>
-        </a>
-        <a className="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-4 py-1.5 hover:text-violet-600 active:scale-90 transition-all duration-200" href="#">
-          <span className="material-symbols-outlined mb-1" data-icon="person">person</span>
-          <span className="font-inter text-[10px] font-semibold uppercase tracking-wider">Akun</span>
-        </a>
-      </nav>
+      <BottomNavBar />
     </>
   );
 }

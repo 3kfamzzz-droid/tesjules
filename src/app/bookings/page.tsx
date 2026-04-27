@@ -1,23 +1,10 @@
+import TopAppBar from '@/components/TopAppBar';
 import BottomNavBar from '@/components/BottomNavBar';
 
 export default function Bookings() {
   return (
     <>
-      <header className="fixed top-0 w-full z-50 bg-[#f8f9fa] dark:bg-gray-900 bg-opacity-80 backdrop-blur-xl shadow-sm dark:shadow-none">
-        <div className="flex justify-between items-center px-6 h-16 w-full max-w-screen-xl mx-auto">
-          <div className="flex items-center gap-4">
-            <span className="material-symbols-outlined text-[#484554] dark:text-gray-400 cursor-pointer active:scale-95 duration-200" data-icon="menu">menu</span>
-            <span className="text-2xl font-extrabold text-[#451ebb] dark:text-[#5d3fd3] tracking-tight font-['Manrope']">Reserveo</span>
-          </div>
-          <div className="w-8 h-8 rounded-full overflow-hidden border-2 border-primary/20">
-            <img
-              alt="Foto Profil Pengguna"
-              className="w-full h-full object-cover"
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbn4znWsdHDi1BkYhmAGl6-5lnsNG-5YRy54XHM4RjWJMShN0R_QBEuRXFNXjAy7f3j86atoURYhXsGmElCO2gfB16JJl6-y42Q3yUPSVHPBUgF4mhpjXxZ0B2bwO9xsarGUCHYOzkP8Q481DadQIeW1duGz8pv-1H7uN9VUU5aF_QzmIT0E6l70J2SBlljdOsB30KZ1XNgqbQH13e5EoXfQ96-82lZkPFx-HYmwRR6Cq1oeXJg4bZh3gcI8eYpI7PoqCsK1aKCgk5"
-            />
-          </div>
-        </div>
-      </header>
+      <TopAppBar profilePicUrl="https://lh3.googleusercontent.com/aida-public/AB6AXuBbn4znWsdHDi1BkYhmAGl6-5lnsNG-5YRy54XHM4RjWJMShN0R_QBEuRXFNXjAy7f3j86atoURYhXsGmElCO2gfB16JJl6-y42Q3yUPSVHPBUgF4mhpjXxZ0B2bwO9xsarGUCHYOzkP8Q481DadQIeW1duGz8pv-1H7uN9VUU5aF_QzmIT0E6l70J2SBlljdOsB30KZ1XNgqbQH13e5EoXfQ96-82lZkPFx-HYmwRR6Cq1oeXJg4bZh3gcI8eYpI7PoqCsK1aKCgk5" />
 
       <main className="pt-24 px-6 max-w-screen-xl mx-auto pb-32">
         {/* Section Header */}

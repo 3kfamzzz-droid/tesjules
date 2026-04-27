@@ -1,27 +1,10 @@
+import TopAppBar from '@/components/TopAppBar';
 import BottomNavBar from '@/components/BottomNavBar';
 
 export default function Profile() {
   return (
     <>
-      <header className="bg-[#f8f9fa] dark:bg-gray-900 bg-opacity-80 backdrop-blur-xl fixed top-0 w-full z-50 shadow-sm dark:shadow-none">
-        <div className="flex justify-between items-center px-6 h-16 w-full max-w-screen-xl mx-auto">
-          <div className="flex items-center gap-4">
-            <button className="text-[#484554] dark:text-gray-400 active:scale-95 duration-200">
-              <span className="material-symbols-outlined" data-icon="menu">menu</span>
-            </button>
-            <h1 className="text-2xl font-extrabold text-[#451ebb] dark:text-[#5d3fd3] tracking-tight font-headline">Reserveo</h1>
-          </div>
-          <div className="flex items-center">
-            <div className="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden border-2 border-primary/10">
-              <img
-                alt="Foto Profil Pengguna"
-                className="w-full h-full object-cover"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuubl67undP7CDEcRaBY0fHhfztzjiR_XDw3VPeAJkqmj56VVh0lbhnjPZyl-GRtOsM4OjPlrK1c1dtPIHOi5-qScsjU33gRoso1uQfVdIIqDXSVssRWgpJ-taUq2N2QvK7ZL9xYjvPhK2oYl7VKUWc6pMZYYxizwL_6nnSMe114NksNOYdX-V9jPAr_nHtlYmPpkZO4YH-CAcVj3cGSvI5u7V6eyq_wbo1IqJH-JaXOiyn_SE0qxviaqy61qZr5HlSgo_ZUiIcRAc"
-              />
-            </div>
-          </div>
-        </div>
-      </header>
+      <TopAppBar profilePicUrl="https://lh3.googleusercontent.com/aida-public/AB6AXuBuubl67undP7CDEcRaBY0fHhfztzjiR_XDw3VPeAJkqmj56VVh0lbhnjPZyl-GRtOsM4OjPlrK1c1dtPIHOi5-qScsjU33gRoso1uQfVdIIqDXSVssRWgpJ-taUq2N2QvK7ZL9xYjvPhK2oYl7VKUWc6pMZYYxizwL_6nnSMe114NksNOYdX-V9jPAr_nHtlYmPpkZO4YH-CAcVj3cGSvI5u7V6eyq_wbo1IqJH-JaXOiyn_SE0qxviaqy61qZr5HlSgo_ZUiIcRAc" />
 
       <main className="pt-24 pb-32 px-6 max-w-screen-md mx-auto">
         {/* Profile Header Section */}

@@ -1,21 +1,10 @@
+import TopAppBar from '@/components/TopAppBar';
 import BottomNavBar from '@/components/BottomNavBar';
 
 export default function HomeAlt() {
   return (
     <>
-      <header className="fixed top-0 w-full z-50 bg-[#f8f9fa]/80 backdrop-blur-xl shadow-[0px_12px_32px_rgba(25,28,29,0.06)] no-border tonal-shift-surface-low flex items-center justify-between px-6 py-4">
-        <div className="flex items-center gap-4">
-          <span className="material-symbols-outlined text-on-surface-variant active:scale-95 transition-transform duration-200">menu</span>
-          <h1 className="font-headline text-2xl font-extrabold tracking-tighter text-[#451ebb]">Reserveo</h1>
-        </div>
-        <div className="w-10 h-10 rounded-full bg-surface-container-highest border-2 border-primary-container/20 flex items-center justify-center overflow-hidden active:scale-95 transition-transform duration-200">
-          <img
-            alt="Profil Pengguna"
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvYCCEdOp2eG0emyoJbChB8fE4dRnYVes7_o755fKLYbqi3kn-7SCCmAMibXMRug4ebwG5Kr3ER1UrbAHkXT3o7y_893gF7ctwK9BxauluZS5f6SQ5tzE9Wi0o1ECw7Me7E_u8aTr1LMviNjZriqPQD05gUo2xNSxgUIu9My-w3tDrQwf7o2c-MuPFQ2YsEqucbBCJZUzwA1njg167dPe2DahMTFnnQwghMNzHxi8Ztt8phkM4bko2IvkxCe64wMbP9v5GXqlJAX_Y"
-            className="w-full h-full object-cover"
-          />
-        </div>
-      </header>
+      <TopAppBar profilePicUrl="https://lh3.googleusercontent.com/aida-public/AB6AXuDvYCCEdOp2eG0emyoJbChB8fE4dRnYVes7_o755fKLYbqi3kn-7SCCmAMibXMRug4ebwG5Kr3ER1UrbAHkXT3o7y_893gF7ctwK9BxauluZS5f6SQ5tzE9Wi0o1ECw7Me7E_u8aTr1LMviNjZriqPQD05gUo2xNSxgUIu9My-w3tDrQwf7o2c-MuPFQ2YsEqucbBCJZUzwA1njg167dPe2DahMTFnnQwghMNzHxi8Ztt8phkM4bko2IvkxCe64wMbP9v5GXqlJAX_Y" />
 
       <main className="pt-24 pb-32 px-6 max-w-screen-xl mx-auto">
         {/* Hero Search Section */}

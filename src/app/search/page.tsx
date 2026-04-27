@@ -1,17 +1,16 @@
+import TopAppBar from '@/components/TopAppBar';
 import BottomNavBar from '@/components/BottomNavBar';
 
 export default function Search() {
   return (
     <>
-      <header className="fixed top-0 w-full z-50 bg-[#f8f9fa]/80 dark:bg-[#191c1d]/80 backdrop-blur-xl shadow-[0px_12px_32px_rgba(25,28,29,0.06)] flex items-center justify-between px-6 py-4">
-        <div className="flex items-center gap-3">
-          <span className="material-symbols-outlined text-[#451ebb] dark:text-[#d0bcff] active:scale-95 transition-transform duration-200 cursor-pointer">menu</span>
-          <h1 className="text-2xl font-extrabold tracking-tighter text-[#451ebb] dark:text-[#d0bcff] font-['Manrope']">Reserveo</h1>
-        </div>
-        <div className="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center text-[10px] text-on-primary font-bold active:scale-95 transition-transform duration-200">
-          JD
-        </div>
-      </header>
+      <TopAppBar
+        rightAction={
+          <div className="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center text-[10px] text-on-primary font-bold active:scale-95 transition-transform duration-200">
+            JD
+          </div>
+        }
+      />
 
       <main className="pt-24 pb-32 px-6 max-w-screen-xl mx-auto">
         {/* Search & Hero */}
