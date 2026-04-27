@@ -1,16 +1,12 @@
+import TopAppBar from '@/components/TopAppBar';
 import BottomNavBar from '@/components/BottomNavBar';
 
 export default function Explore() {
   return (
     <>
-      {/* TopAppBar - Custom implementation for Explore page to match design */}
-      <header className="fixed top-0 w-full z-50 bg-[#f8f9fa] dark:bg-gray-900 bg-opacity-80 backdrop-blur-xl shadow-sm dark:shadow-none">
-        <div className="flex justify-between items-center px-6 h-16 w-full max-w-screen-xl mx-auto">
-          <div className="flex items-center gap-4">
-            <span className="material-symbols-outlined text-on-surface-variant cursor-pointer">menu</span>
-            <span className="text-2xl font-extrabold text-[#451ebb] dark:text-[#5d3fd3] tracking-tight font-headline">Reserveo</span>
-          </div>
-          <div className="flex items-center gap-3">
+      <TopAppBar
+        rightAction={
+          <>
             <button className="flex items-center gap-2 bg-surface-container-low px-4 py-2 rounded-full text-label-md font-medium text-on-surface-variant border border-outline-variant/10">
               <span className="material-symbols-outlined text-[18px]">map</span>
               <span className="font-label uppercase tracking-wider text-[10px]">Lihat Peta</span>
@@ -22,9 +18,9 @@ export default function Explore() {
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuAb2z6THfvVamceEbLkgqyZk04fhf7XGGRozvhalc1S5sN4laLiwvIqB8ihQ8VZnPVCX2aJGD_CFC5MMrOM8-f0IWKa1v86SIKibjC-hHjSqMrQlmoOmBwMEbRcqNSPdXSeDxBL8AsYn98Ky6aF0aM_9nKWH48nzjPdFmnkar4vvEqnDEe3kH6LDlOoQnS71Y1zEb63rumHSYCHhx0SAKKCYKM9bAsraZYDcG1dPvGNTXYiKk9sGST5CSMf-S772OEJ_6DLjlAZOa_u"
               />
             </div>
-          </div>
-        </div>
-      </header>
+          </>
+        }
+      />
 
       <main className="pt-20 pb-28 px-6 max-w-screen-xl mx-auto">
         {/* Editorial Header & Search */}

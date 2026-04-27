@@ -1,15 +1,18 @@
+import TopAppBar from '@/components/TopAppBar';
+
 export default function VenueAlt() {
   return (
     <>
-      <header className="fixed top-0 w-full z-50 bg-[#f8f9fa]/80 backdrop-blur-xl flex items-center justify-between px-6 py-4 shadow-[0px_12px_32px_rgba(25,28,29,0.06)]">
-        <button className="active:scale-95 transition-transform duration-200">
-          <span className="material-symbols-outlined text-[#451ebb]">arrow_back</span>
-        </button>
-        <h1 className="font-headline tracking-tight font-bold text-[#451ebb]">Elite Padel Club</h1>
-        <button className="active:scale-95 transition-transform duration-200">
-          <span className="material-symbols-outlined text-[#451ebb]">favorite</span>
-        </button>
-      </header>
+      <TopAppBar
+        title="Elite Padel Club"
+        showBackIcon={true}
+        showMenuIcon={false}
+        rightAction={
+          <button className="active:scale-95 transition-transform duration-200">
+            <span className="material-symbols-outlined text-[#451ebb]">favorite</span>
+          </button>
+        }
+      />
 
       <main className="pb-32">
         {/* Hero Section */}

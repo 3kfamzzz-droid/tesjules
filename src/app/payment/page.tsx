@@ -1,16 +1,18 @@
+import TopAppBar from '@/components/TopAppBar';
+
 export default function Payment() {
   return (
     <>
-      {/* Top App Bar - Transactional mode: Suppression of Nav Shell active */}
-      <header className="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-xl flex items-center justify-between px-6 h-16 shadow-[0px_12px_32px_rgba(25,28,29,0.06)]">
-        <div className="flex items-center gap-4">
-          <button className="active:scale-95 transition-transform text-violet-700">
-            <span className="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
-          </button>
-          <h1 className="font-manrope font-bold text-lg tracking-tight text-on-surface">Pembayaran</h1>
-        </div>
-        <div className="font-manrope font-black text-violet-700 tracking-tighter text-lg">Reserveo</div>
-      </header>
+      <TopAppBar
+        title="Pembayaran"
+        showBackIcon={true}
+        showMenuIcon={false}
+        rightAction={
+          <div className="font-manrope font-black text-[#451ebb] dark:text-[#5d3fd3] tracking-tighter text-lg">
+            Reserveo
+          </div>
+        }
+      />
 
       <main className="pt-24 pb-32 px-6 max-w-md mx-auto">
         {/* Order Summary Section */}
